@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "brand": "Hydro Flask",
+    "capacity_ml": 750,
+    "material": "Stainless Steel",
+    "color": "Black",
+    "price_usd": 39.95,
+    "inStock": true,
+    "image_url": "https://example.com/images/hydro-flask-750ml-black.jpg"
+  },
+  {
+    "id": 2,
+    "brand": "Nalgene",
+    "capacity_ml": 1000,
+    "material": "BPA-Free Plastic",
+    "color": "Blue",
+    "price_usd": 14.99,
+    "inStock": true,
+    "image_url": "https://example.com/images/nalgene-1000ml-blue.jpg"
+  },
+  {
+    "id": 3,
+    "brand": "Contigo",
+    "capacity_ml": 600,
+    "material": "Stainless Steel",
+    "color": "Silver",
+    "price_usd": 24.5,
+    "inStock": false,
+    "image_url": "https://example.com/images/contigo-600ml-silver.jpg"
+  },
+  {
+    "id": 4,
+    "brand": "CamelBak",
+    "capacity_ml": 710,
+    "material": "Tritan Plastic",
+    "color": "Red",
+    "price_usd": 18.75,
+    "inStock": true,
+    "image_url": "https://example.com/images/camelbak-710ml-red.jpg"
+  },
+  {
+    "id": 5,
+    "brand": "S'well",
+    "capacity_ml": 500,
+    "material": "Insulated Stainless Steel",
+    "color": "White",
+    "price_usd": 35.0,
+    "inStock": false,
+    "image_url": "https://example.com/images/swell-500ml-white.jpg"
+  }
+]
